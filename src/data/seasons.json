@@ -1,0 +1,27 @@
+[
+  {
+    "name": "winter",
+    "start": "01-11",
+    "end": "31-12"
+  },
+  {
+    "name": "winter",
+    "start": "01-01",
+    "end": "31-02"
+  },
+  {
+    "name": "summer",
+    "start": "01-03",
+    "end": "31-05"
+  },
+  {
+    "name": "monsoon",
+    "start": "01-06",
+    "end": "31-09"
+  },
+  {
+    "name": "autumn",
+    "start": "01-10",
+    "end": "31-10"
+  }
+]

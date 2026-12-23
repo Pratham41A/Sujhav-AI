@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Makar Sankranti",
+    "start": "08-01",
+    "end": "15-01"
+  },
+  {
+    "name": "Republic Day",
+    "start": "19-01",
+    "end": "26-01"
+  },
+  {
+    "name": "Eid Al Fitr",
+    "start": "03-03",
+    "end": "10-03"
+  },
+  {
+    "name": "Holi",
+    "start": "13-03",
+    "end": "22-03"
+  },
+  {
+    "name": "Eid Al Adha",
+    "start": "10-05",
+    "end": "17-05"
+  },
+  {
+    "name": "Independence Day",
+    "start": "08-08",
+    "end": "15-08"
+  },
+  {
+    "name": "Raksha Bandhan",
+    "start": "10-08",
+    "end": "17-08"
+  },
+  {
+    "name": "Janmashtami",
+    "start": "18-08",
+    "end": "25-08"
+  },
+  {
+    "name": "Ganesh Chaturthi",
+    "start": "28-08",
+    "end": "14-09"
+  },
+  {
+    "name": "Navratri",
+    "start": "23-09",
+    "end": "09-10"
+  },
+  {
+    "name": "Diwali",
+    "start": "20-10",
+    "end": "31-10"
+  },
+  {
+    "name": "Christmas",
+    "start": "18-12",
+    "end": "25-12"
+  }
+]
